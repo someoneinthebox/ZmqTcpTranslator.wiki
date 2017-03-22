@@ -10,6 +10,10 @@
 
 > `-topic <topic_name>`             : filter topic. Default is empty;
 
+> `-ignore <key1,key2,...,keyN>`    : ignore some keys;
+
+> `-usesendsize`                    : send a package size first;
+
 > `-uselogs 1`                      : write log-file (_logWork-<дата>.log_);
 
 > `-i(nstall) [account] [password]` : install the service. Optionally with ligin and password;
