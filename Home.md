@@ -16,7 +16,7 @@
 
 > `-uselogs 1`                      : write log-file (_logWork-<date>.log_);
 
-> `-i(nstall) [account] [password]` : install the service. Optionally with ligin and password;
+> `-i(nstall) [account] [password]` : install the service. Optionally with login and password;
 
 > `-u(ninstall)`                    : uninstall the service;
 
